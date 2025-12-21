@@ -30,7 +30,7 @@ $syarat_2 = ($mahasiswa["hutang_perpustakaan"] == false && $sisa_uang_akhir >= 0
 
 $lolos_krs = $syarat_1 || $syarat_2;
 
-echo "<h3>--- HASIL TUGAS STUDY GROUP #2 ---</h3>";
+echo "<h3>--- WEEK 2 ---</h3>";
 echo "<b>Nama Mahasiswa:</b> " . $mahasiswa["nama"] . "<br>";
 echo "<b>Sisa Uang Awal:</b> Rp " . number_format($mahasiswa["sisa_uang"]) . "<br>";
 echo "<b>Total Tagihan SKS:</b> Rp " . number_format($total_tagihan) . "<br>";
